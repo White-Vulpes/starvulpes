@@ -1,0 +1,52 @@
+.header {
+  margin: 1rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.logo img {
+  aspect-ratio: 1/1;
+  width: clamp(3.125rem, 2.9605rem + 0.6579vw, 3.75rem);
+}
+
+.quotes {
+  display: flex;
+}
+
+.hello {
+  height: calc(100vh - (80px + 1rem));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.audio-sine {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.orb {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  /* z-index: -1; */
+}
+
+.project {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.left{
+  height: 100%;
+}
+
+.right{
+  height: 100%;
+}

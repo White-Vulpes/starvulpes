@@ -1,0 +1,18 @@
+.dash-animation {
+  animation: dash-pulse 4s infinite;
+}
+
+@keyframes dash-pulse {
+  0% {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 1560;
+  }
+  100% {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 3200;
+  }
+}

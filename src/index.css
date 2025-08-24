@@ -1,13 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+@font-face {
+  font-family: "schluber";
+  src: url("./assets/fonts/Schluber.ttf");
+}
+
+@font-face {
+  font-family: "rom";
+  src: url("./assets/fonts/rom.ttf");
+}
+
+@font-face {
+  font-family: "bebas";
+  src: url("./assets/fonts/bebas.ttf");
+}
+
+@font-face {
+  font-family: "camiro";
+  src: url("./assets/fonts/Camiro.ttf");
+}
+
+@font-face {
+  font-family: "Griffiths";
+  src: url("./assets/fonts/Griffiths.otf");
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+#root {
+  height: 100vh;
 }
